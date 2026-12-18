@@ -1,0 +1,46 @@
+.box-orange{
+    background-color: rgb(255, 166, 0);/*--cor do FUNDUU*/
+    height:500px;/*--Altura*/
+    width:501px;/*--Largura*/
+    position:static;/*--Posição*/
+    top:100px;/*--top*/
+    left:500px;/*--esquerda*/
+    }
+    .box-blue {
+        background-color: rgba(0, 0, 255, 0.737);/*cor do FUNDUU*/
+        height:400px;/*--Altura*/
+        width:400px;/*--Largura*/
+        position:absolute;/*--Posição*/
+        top:50px;/*--top*/
+        left:50px;/*--Direita*/
+    }
+
+.box-red{
+    background-color: rgba(255, 0, 0, 0.735);/*--cor de FUNDUU*/
+    height:300px;/*--Altura*/
+    width:300px;/*--Largura*/
+    position:absolute;/*--Posição*/
+    top:100px;/*--top*/
+    left:100px;/
+}
+.box-yellow{
+    background-color: rgba(255, 255, 0, 0.848);/*--cor de FUNDUU*/
+    height:200px;/*--Altura*/
+    width:200px;/*--Largura*/
+    position:absolute;/*--Posição*/
+    top:150px;/*--top*/
+    left:150px;
+    z-index:90;
+}
+.box-black{
+    background-color: black;
+    height:100px;
+    width:100px;
+    position:absolute;
+    left:200px;
+    top:200px;
+    z-index:90;
+}
+.h-preto{
+color: white;
+}
